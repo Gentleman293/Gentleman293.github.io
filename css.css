@@ -352,12 +352,16 @@ a.icon_card:hover .icon {
     background: linear-gradient(160deg, var(--blue-deep), var(--blue-light));
     transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
     margin-top: 30px;
-    height: 600px;
+    height: auto;
     
 }
 
 .icon_about img{
     width: 100%;
+    display: block;
+    height: auto;
+    
+
 }
 
 /* ---------- member page ---------- */
@@ -983,11 +987,21 @@ html {
     margin-top: 0;
 }
 
+.icon_about {
+    height: auto;
+    
+}
+
 
 /* small phones: brand goes on its own row above the links */
 @media (max-width: 480px) {
     .left_panel {
         flex-wrap: wrap;
+    }
+
+    .left_panel_item {
+        flex-wrap: wrap;
+        font-size: 14px;
     }
 
     .left_panel_brand {
@@ -1019,3 +1033,4 @@ html {
         transform: none;
     }
 }
+
