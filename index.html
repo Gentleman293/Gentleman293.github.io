@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <link rel="stylesheet" href="css.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap"
+        rel="stylesheet">
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Сообщество — Главная</title>
+    <script src="theme.js"></script>
+    <script src="carousel.js" defer></script>
+    <script src="filters.js" defer></script>
+    <script src="reveal.js"></script>
+
+</head>
+
+<body>
+    <div class="page">
+        <div class="sidebar">
+            <nav class="left_panel">
+                <a href="index.html" class="left_panel_brand">Сообщество</a>
+                <a href="about.html" class="left_panel_item">| О нас</a>
+                <a href="contacts.html" class="left_panel_item">| Контакты</a>
+                <a href="support.html" class="left_panel_item">| Помощь</a>
+            </nav>
+
+            <div class="theme_panel">
+                <div class="theme_panel_title">Оформление</div>
+                <button type="button" id="theme_toggle" class="theme_toggle" role="switch" aria-checked="false">
+                    <span class="theme_switch"><span class="theme_knob"></span></span>
+                    <span class="theme_label">Тёмная тема</span>
+                </button>
+            </div>
+        </div>
+
+        <article class="main_panel">
+            <div class="people">
+                <h2 class="people_text">Наши участники</h2>
+            </div>
+
+            <div class="works_filters people_filters" aria-label="Фильтр участников по виду творчества"></div>
+
+            <div class="works_carousel">
+                <div class="works_track" tabindex="0" aria-label="Наши участники: листайте влево и вправо">
+
+                    <div class="works_slide">
+                        <div class="people_icon">
+                            <a href="roma.html" class="icon_card" data-tags="Видео">
+                                <span class="icon"><img class="icon_photo" src="photos/photo_2026-04-10_14-32-59.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">KEKIK</span>
+                            </a>
+
+                            <a href="sanya.html" class="icon_card" data-tags="Видео">
+                                <span class="icon"><img class="icon_photo" src="photos/photo_2026-07-14_23-58-49.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">DJENT</span>
+                            </a>
+
+                            <a href="fedya.html" class="icon_card" data-tags="Книги">
+                                <span class="icon"><img class="icon_photo" src="photos/photo_2025-01-20_13-01-35.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">NEREHTA</span>
+                            </a>
+
+                            <a href="piter.html" class="icon_card" data-tags="Видео">
+                                <span class="icon"><img class="icon_photo" src="photos/photo_2026-07-21_22-18-44.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">NuZaxodiBlyat</span>
+                            </a>
+
+                            <a href="vinograd.html" class="icon_card" data-tags="Арт">
+                                <span class="icon"><img class="icon_photo" src="photos/photo_2025-01-05_18-52-31.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">Vinogradniy</span>
+                            </a>
+
+                            <a href="MrBox.html" class="icon_card" data-tags="3Д, Видео">
+                                <span class="icon"><img class="icon_photo" src="photos/photo_2026-07-07_19-24-54.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">MrBox</span>
+                            </a>
+
+                            <a href="l8t.html" class="icon_card" data-tags="3Д, Видео">
+                                <span class="icon"><img class="icon_photo" src="photos/photo_2025-12-31_18-41-14.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">L8T</span>
+                            </a>
+
+                            <a href="billy.html" class="icon_card" data-tags="Арт">
+                                <span class="icon"><img class="icon_photo" src="photos/photo_2025-01-24_01-42-03.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">Billy</span>
+                            </a>
+
+                        </div>
+                    </div>
+
+                    <div class="works_slide">
+                        <div class="people_icon">
+                            <a href="gemchick.html" class="icon_card" data-tags="Видео">
+                                <span class="icon"><img class="icon_photo" src="photos/photo_2025-03-05_23-00-44.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">Gm4k</span>
+                            </a>
+                            <a href="pnopir.html" class="icon_card" data-tags="Видео, Арт">
+                                <span class="icon"><img class="icon_photo" src="photos/photo_2026-05-03_11-39-24.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">Pnopir</span>
+                            </a>
+                            <a href="Drones3D.html" class="icon_card" data-tags="3Д">
+                                <span class="icon"><img class="icon_photo" src="photos\photo_2025-02-06_13-37-08.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">Drones3D</span>
+                            </a>
+                            <a href="GreenCore.html" class="icon_card" data-tags="Арт">
+                                <span class="icon"><img class="icon_photo" src="photos\photo_2025-05-26_21-56-25.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">GreenCore</span>
+                            </a>
+                            <a href="Gaigan.html" class="icon_card" data-tags="3Д">
+                                <span class="icon"><img class="icon_photo" src="photos\photo_2026-11-15_22-38-21.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">Gaigan</span>
+                            </a>
+                            <a href="Volan_de.html" class="icon_card" data-tags="Арт">
+                                <span class="icon"><img class="icon_photo" src="photos\photo_2026-10-09_14-39-59.jpg"
+                                        onerror="this.remove()"></span>
+                                <span class="icon_caption">Volan_de</span>
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <button type="button" class="works_arrow works_prev" aria-label="Предыдущие участники">&#8249;</button>
+                <button type="button" class="works_arrow works_next" aria-label="Следующие участники">&#8250;</button>
+            </div>
+
+            <div class="works_dots"></div>
+
+            <div class="arts">
+                <h2 class="arts_text">Наши работы </h2>
+
+            </div>
+
+            <!-- filter chips are generated from the data-tags below -->
+            <div class="works_filters" aria-label="Фильтр работ по тегам"></div>
+
+            <!-- slides are built by filters.js, 4 works per slide -->
+            <div class="works_carousel" data-filterable>
+                <div class="works_track" tabindex="0" aria-label="Наши работы"></div>
+
+                <button type="button" class="works_arrow works_prev" aria-label="Предыдущие работы">&#8249;</button>
+                <button type="button" class="works_arrow works_next" aria-label="Следующие работы">&#8250;</button>
+            </div>
+
+            <div class="works_dots"></div>
+
+            <!-- all works live here, one card each; tags go into data-tags, comma separated -->
+
+            <!-- первая страница -->
+
+            <div class="works_source" hidden>
+                <div class="icon_card" data-tags="Видео" data-author="DJENT">
+                    <a class="icon" href="https://youtu.be/QfTA_zD2P7w?si=BYmm01nNaQp4teuW" target="_blank"
+                        rel="noopener noreferrer"><img class="icon_photo"
+                            src="photos\works\photo_2026-10-19_22-55-13.jpg" onerror="this.remove()">
+                    </a>
+
+                    ЧТО ПРОИЗОШЛО В DELTARUNE? Пересказ глав 3 и 4
+                </div>
+                <div class="icon_card" data-tags="3Д" data-author="Drones3D">
+                    <div class="icon"><img class="icon_photo" src="photos\works\photo_2025-11-05_15-45-18.jpg"
+                            onerror="this.remove()"></div>
+
+                </div>
+                <div class="icon_card" data-tags="Видео" data-author="KEKIK">
+                    <a class="icon" href="https://youtu.be/P8UFlkJu3zM?si=NusdQBVX3PRTBrrv" target="_blank"
+                        rel="noopener noreferrer"><img class="icon_photo" src="photos\works\roma_4.jpg"
+                            onerror="this.remove()">
+                    </a>
+                    вы не поняли ООР из ДРОНОВ УБИЙЦ
+                </div>
+                <div class="icon_card" data-tags="Видео" data-author="DJENT">
+                    <a class="icon" href="https://youtu.be/v2nbKuHDQbQ?si=lDxSMS6MYZmbJmkV" target="_blank"
+                        rel="noopener noreferrer"><img class="icon_photo"
+                            src="photos\works\photo_2026-07-17_18-30-21.jpg" onerror="this.remove()">
+                    </a>
+
+                    Кит ТОЧНО не сможет спасти ЭТИ миры
+                </div>
+
+                <!-- вторая страница -->
+
+                <div class="icon_card" data-tags="Видео" data-author="Pnopir">
+                    <a class="icon" href="https://youtu.be/Mc0rkO53NZo?si=Lygf1kIX6F1zzxnh" target="_blank"
+                        rel="noopener noreferrer"><img class="icon_photo"
+                            src="photos\works\photo_2026-08-09_22-07-34.jpg" onerror="this.remove()">
+                    </a>
+
+                    ЭТА ИГРА СЛИШКОМ СТРАННАЯ…
+                </div>
+                <div class="icon_card" data-tags="Видео" data-author="KEKIK">
+                    <a class="icon" href="https://youtu.be/tjV6wwVdklk?si=9AHojnOOjpTqbGUu" target="_blank"
+                        rel="noopener noreferrer"><img class="icon_photo" src="photos\works\roma_1.jpg"
+                            onerror="this.remove()">
+                    </a>
+                    HELLDIVERS 1 ОТ ТРЕТЬЕГО ЛИЦА | Helldivers: Dive Harder
+                </div>
+                <div class="icon_card" data-tags="3Д" data-author="L8T">
+                    <div class="icon"><img class="icon_photo" src="photos\works\photo_2026-09-16_16-23-55.jpg"
+                            onerror="this.remove()"></div>
+
+                </div>
+                <div class="icon_card" data-tags="Видео" data-author="L8T">
+                    <a class="icon" href="https://youtu.be/aHNLzXECalo?si=p8rcP1VZoAaX0lYq" target="_blank"
+                        rel="noopener noreferrer"><img class="icon_photo"
+                            src="photos\works\photo_2026-10-23_23-06-38.jpg" onerror="this.remove()">
+                    </a>
+                    Тир-лист Персонажей ГЛИТЧ ПРОДАКШН
+                </div>
+
+                <!-- третья страница -->
+
+                <div class="icon_card" data-tags="Арт" data-author="Volan_de">
+                    <div class="icon"><img class="icon_photo" src="photos\works\Volan_2.jpg" onerror="this.remove()">
+                    </div>
+                </div>
+                <div class="icon_card" data-tags="Арт" data-author="Volan_de">
+                    <div class="icon"><img class="icon_photo" src="photos\works\Volan_4.jpg" onerror="this.remove()">
+                    </div>
+
+                </div>
+                <div class="icon_card" data-tags="3Д" data-author="Gaigan">
+                    <div class="icon"><img class="icon_photo" src="photos\works\Gaigan_2.jpg" onerror="this.remove()">
+                    </div>
+
+                </div>
+                <div class="icon_card" data-tags="3Д" data-author="Gaigan">
+                    <div class="icon"><img class="icon_photo" src="photos\works\Gaigan_4.jpg" onerror="this.remove()">
+                    </div>
+                </div>
+
+
+                <!-- четвертая страница -->
+
+                <div class="icon_card" data-tags="Арт" data-author="Vinoog">
+                    <div class="icon"><img class="icon_photo" src="photos\works\vinor_2.jpg" onerror="this.remove()">
+                    </div>
+                </div>
+                <div class="icon_card" data-tags="Арт" data-author="Billy">
+                    <div class="icon"><img class="icon_photo" src="photos\works\billy_1.jpg" onerror="this.remove()">
+                    </div>
+
+                </div>
+                <div class="icon_card" data-tags="Арт" data-author="Vinoog">
+                    <div class="icon"><img class="icon_photo" src="photos\works\vinor_4.jpg" onerror="this.remove()">
+                    </div>
+
+                </div>
+                <div class="icon_card" data-tags="Арт" data-author="Billy">
+                    <div class="icon"><img class="icon_photo" src="photos\works\billy_3.jpg" onerror="this.remove()">
+                    </div>
+
+                </div>
+            </div>
+        </article>
+    </div>
+</body>
+
+</html>
